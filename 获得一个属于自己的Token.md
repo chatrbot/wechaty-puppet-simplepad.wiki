@@ -1,5 +1,6 @@
 ## 为什么需要一个Token  
-整个puppet的生态需要投入不少开发精力,而puppet实例的运行也会占用一定的服务器资源,所以我们用token的形式来避免资源的浪费和项目的持续发展.    
+整个puppet的生态需要投入不少开发精力,而puppet实例的运行也会占用一定的服务器资源,所以我们用token的形式来避免资源的浪费和项目的持续发展.   
+   
 作为Wechaty社区一员Token机制和Wechaty保持一致详细情况参见：[Wechaty Token 申请及使用文档和常见问题](https://github.com/juzibot/Welcome/wiki/Everything-about-Wechaty#1Token-%E7%9A%84%E5%8A%9F%E8%83%BD%E5%92%8C%E7%94%B3%E8%AF%B7)。
 ## 试用Token 
 如果你想尝试一下SimplePad,可以打开我们的[管理后台](#)注册一个帐号,花费一元钱获取一个为期3天的体验Token(一个账户只有一次机会).  
