@@ -1,1 +1,7 @@
-Welcome to the wechaty-puppet-simplepad wiki!
+### 如何开始
+- [获取一个Token](#)
+- [运行示例DEMO](#)
+
+### 获得帮助
+- [API使用示例](#)
+- [常见问题](#)
