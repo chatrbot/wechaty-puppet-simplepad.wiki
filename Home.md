@@ -1,5 +1,5 @@
 ## 为什么是"SimplePad"?
-社区里已经有很多优秀的Puppet可以供大家选择,从最早的[PadPlus](https://github.com/wechaty/wechaty-puppet-padplus),到现在优秀的第三方[PadLocal](https://github.com/padlocal/wechaty-puppet-padlocal),都是非常不错的Puppet实现.而SimplePad和这两者的区别不仅是代码的实现,还有一个是产品开发的顺序.  
+社区里已经有很多优秀的Puppet可以供大家选择,从最早的[PadPlus](https://github.com/wechaty/wechaty-puppet-padplus),到现在优秀的第三方[PadLocal](https://github.com/padlocal/wechaty-puppet-padlocal),都是非常不错的Puppet实现.而SimplePad和这两者的区别不仅是代码的实现,还有一个是产品出现的顺序.  
 之前在Wechaty社区群内大家也有听说Wechaty正在进行一系列的Restful风格的接口开发,其实SimplePad就是基于一套Http的协议(对外开放)接口开发而来,SimplePad其实是这套接口的"Puppet"实现而已.  
 也是因为有这一整套完整接口作为整个Simplepad的基础,使得整个Puppet技术应用上显得特别的"简单".没有GRPC,没有Protobuf,没有代理.只有简单的Http和Websocket(其实WebSocket也只是为了Puppet的妥协,我们的接口协议提供Http方式的回调).如果想发送一条消息,只需要简单的调用一个Http接口即可,所以的数据流通也是大家最熟悉的Json格式,无需解码,直截了当.  
 这就是"SimplePad"的由来,简单并不意味着低级.
