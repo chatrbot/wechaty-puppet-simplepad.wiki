@@ -448,7 +448,7 @@ await bot.Friendship.add(contact!, "朋友，你好");
 ```
 ### 通过微信号搜索联系人，并添加好友
 ```typescript
-const contact = await bot.Friendship.search({ weixin: "PadLocal" });
+const contact = await bot.Friendship.search({ weixin: "SimplePad" });
 await bot.Friendship.add(contact!, "朋友，你好");
 ```
 ## 群聊
