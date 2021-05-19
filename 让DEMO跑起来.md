@@ -10,11 +10,5 @@ $ node -v // >= v12.0.0
 >tips: 您也可以通过[nvm](https://github.com/nvm-sh/nvm)来管理您的node环境
 
 ## 获取Demo
-我们为您准备了一个简单的[Demo](https://github.com/chatrbot/wechaty-puppet-simplepad-demo)项目来熟悉Wechaty
-```shell
-$ git clone https://github.com/chatrbot/wechaty-puppet-simplepad-demo
-$ cd wechaty-puppet-simplepad-demo
-$ npm install
-```
-## 修改Demo中的Token
-## TODO
+我们为您准备了一个简单的[Demo](https://github.com/chatrbot/wechaty-puppet-simplepad-demo)项目来熟悉Wechaty-Puppet-SimplePad  
+您可以按照Demo中的指印来体验SimplePad
