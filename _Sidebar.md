@@ -5,6 +5,6 @@
 - [让DEMO跑起来](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/%E8%AE%A9DEMO%E8%B7%91%E8%B5%B7%E6%9D%A5)  
 
 ### 进阶开发
-- [Wechaty API使用示例](#)
+- [Wechaty API使用示例](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B)
 - [Http API使用手册](#)
 - [常见问题](#)
