@@ -1,54 +1,54 @@
 ## 使用示例
 > 这里是基本的Wechaty使用示例,具体操作和项目结构可以根据自己项目来修改
-- [登录机器人](#)
+- [登录机器人](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E7%99%BB%E5%BD%95%E6%9C%BA%E5%99%A8%E4%BA%BA)
   - [创建机器人](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%88%9B%E5%BB%BA%E6%9C%BA%E5%99%A8%E4%BA%BA)
   - [启动机器人和注册回调事件](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%90%AF%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%92%8C%E6%B3%A8%E5%86%8C%E5%9B%9E%E8%B0%83%E4%BA%8B%E4%BB%B6)
-- [发送消息](#)
-  - [发送文字](#)
+- [发送消息](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF)
+  - [发送文字](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E6%96%87%E5%AD%97)
   - [发送文字,群聊@某人](#)
-  - [发送联系人卡片](#)
-  - [发送图片](#)
-  - [发送语音](#)
-  - [发送视频](#)
-  - [发送文件](#)
-  - [发送链接](#)
-  - [发送小程序卡片](#)
-  - [发送表情(动图)](#)
-  - [撤回消息](#)
-  - [接收消息](#)
-- [联系人](#)
-  - [获取所有联系人列表](#)
-  - [判断联系人是否为好友](#)
-  - [获取/设置BOT自己的昵称](#)
-  - [获取BOT自己的二维码](#)
-  - [设置BOT自己的签名](#)
-  - [获取/设置他人昵称](#)
-  - [获取自己/其他人的头像](#)
-  - [删除联系人](#)
-  - [通过好友申请](#)
-  - [添加联系人](#)
-  - [通过手机号搜索联系人，并添加好友](#)
-  - [通过微信号搜索联系人，并添加好友](#)
-- [群聊](#)
-  - [获取群聊列表](#)
-  - [创建群聊](#)
-  - [获取群聊成员](#)
-  - [添加群聊成员](#)
-  - [剔除群聊成员](#)
-  - [获取群聊头像](#)
-  - [获取群聊二维码](#)
-  - [获取/设置群聊名称](#)
-  - [获取/设置群公告](#)
-  - [退出群聊](#)
-  - [通过群邀请(加入他人的群聊)](#)
-  - [有人加入群聊通知](#)
-  - [有人退出群聊通知](#)
-  - [群聊名称发生变化通知](#)
-- [联系人标签](#)
-  - [为用户添加标签](#)
-  - [删除用户标签](#)
-  - [删除标签](#)
-  - [获取用户标签](#)
+  - [发送联系人名片](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E8%81%94%E7%B3%BB%E4%BA%BA%E5%90%8D%E7%89%87)
+  - [发送图片](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E5%9B%BE%E7%89%87)
+  - [发送语音](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E8%AF%AD%E9%9F%B3)
+  - [发送视频](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E8%A7%86%E9%A2%91)
+  - [发送文件](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E6%96%87%E4%BB%B6)
+  - [发送链接](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E9%93%BE%E6%8E%A5)
+  - [发送小程序卡片](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E5%B0%8F%E7%A8%8B%E5%BA%8F)
+  - [发送表情](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E8%A1%A8%E6%83%85)
+  - [撤回消息](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E6%92%A4%E5%9B%9E%E6%B6%88%E6%81%AF)
+  - [接收消息](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E6%8E%A5%E6%94%B6%E6%B6%88%E6%81%AF)
+- [联系人](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%81%94%E7%B3%BB%E4%BA%BA)
+  - [获取所有联系人列表](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E8%81%94%E7%B3%BB%E4%BA%BA%E5%88%97%E8%A1%A8)
+  - [判断联系人是否为好友](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%88%A4%E6%96%AD%E8%81%94%E7%B3%BB%E4%BA%BA%E6%98%AF%E5%90%A6%E4%B8%BA%E5%A5%BD%E5%8F%8B)
+  - [获取/设置BOT自己的昵称](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%8E%B7%E5%8F%96%E8%AE%BE%E7%BD%AEbot%E8%87%AA%E5%B7%B1%E7%9A%84%E6%98%B5%E7%A7%B0)
+  - [获取BOT自己的二维码](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%8E%B7%E5%8F%96bot%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%8C%E7%BB%B4%E7%A0%81)
+  - [设置BOT自己的签名](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%AE%BE%E7%BD%AEbot%E8%87%AA%E5%B7%B1%E7%9A%84%E7%AD%BE%E5%90%8D)
+  - [获取/设置他人昵称](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%8E%B7%E5%8F%96%E8%AE%BE%E7%BD%AE%E4%BB%96%E4%BA%BA%E5%A4%87%E6%B3%A8)
+  - [获取自己/其他人的头像](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%8E%B7%E5%8F%96%E8%87%AA%E5%B7%B1%E5%85%B6%E4%BB%96%E4%BA%BA%E7%9A%84%E5%A4%B4%E5%83%8F)
+  - [删除联系人](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%88%A0%E9%99%A4%E8%81%94%E7%B3%BB%E4%BA%BA)
+  - [通过好友申请](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E9%80%9A%E8%BF%87%E5%A5%BD%E5%8F%8B%E7%94%B3%E8%AF%B7)
+  - [添加联系人](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E6%B7%BB%E5%8A%A0%E8%81%94%E7%B3%BB%E4%BA%BA)
+  - [通过手机号搜索联系人，并添加好友](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E9%80%9A%E8%BF%87%E6%89%8B%E6%9C%BA%E5%8F%B7%E6%90%9C%E7%B4%A2%E8%81%94%E7%B3%BB%E4%BA%BA%E5%B9%B6%E6%B7%BB%E5%8A%A0%E5%A5%BD%E5%8F%8B)
+  - [通过微信号搜索联系人，并添加好友](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E9%80%9A%E8%BF%87%E5%BE%AE%E4%BF%A1%E5%8F%B7%E6%90%9C%E7%B4%A2%E8%81%94%E7%B3%BB%E4%BA%BA%E5%B9%B6%E6%B7%BB%E5%8A%A0%E5%A5%BD%E5%8F%8B)
+- [群聊](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E7%BE%A4%E8%81%8A)
+  - [获取群聊列表](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%8E%B7%E5%8F%96%E7%BE%A4%E8%81%8A%E5%88%97%E8%A1%A8)
+  - [创建群聊](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%88%9B%E5%BB%BA%E7%BE%A4%E8%81%8A)
+  - [获取群聊成员](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%8E%B7%E5%8F%96%E7%BE%A4%E8%81%8A%E6%88%90%E5%91%98)
+  - [添加群聊成员](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E6%B7%BB%E5%8A%A0%E7%BE%A4%E8%81%8A%E6%88%90%E5%91%98)
+  - [剔除群聊成员](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%89%94%E9%99%A4%E7%BE%A4%E8%81%8A%E6%88%90%E5%91%98)
+  - [获取群聊头像](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%8E%B7%E5%8F%96%E7%BE%A4%E8%81%8A%E5%A4%B4%E5%83%8F)
+  - [获取群聊二维码](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%8E%B7%E5%8F%96%E7%BE%A4%E8%81%8A%E4%BA%8C%E7%BB%B4%E7%A0%81)
+  - [获取/设置群聊名称](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%8E%B7%E5%8F%96%E8%AE%BE%E7%BD%AE%E7%BE%A4%E8%81%8A%E5%90%8D%E7%A7%B0)
+  - [获取/设置群公告](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%8E%B7%E5%8F%96%E8%AE%BE%E7%BD%AE%E7%BE%A4%E5%85%AC%E5%91%8A)
+  - [退出群聊](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E9%80%80%E5%87%BA%E7%BE%A4%E8%81%8A)
+  - [通过群邀请(加入他人的群聊)](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E9%80%9A%E8%BF%87%E7%BE%A4%E9%82%80%E8%AF%B7%E5%8A%A0%E5%85%A5%E4%BB%96%E4%BA%BA%E7%9A%84%E7%BE%A4%E8%81%8A)
+  - [有人加入群聊通知](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E6%9C%89%E4%BA%BA%E5%8A%A0%E5%85%A5%E7%BE%A4%E8%81%8A%E9%80%9A%E7%9F%A5)
+  - [有人退出群聊通知](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E6%9C%89%E4%BA%BA%E9%80%80%E5%87%BA%E7%BE%A4%E8%81%8A%E9%80%9A%E7%9F%A5)
+  - [群聊名称发生变化通知](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E7%BE%A4%E8%81%8A%E5%90%8D%E7%A7%B0%E5%8F%91%E7%94%9F%E5%8F%98%E5%8C%96%E9%80%9A%E7%9F%A5)
+- [联系人标签](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%81%94%E7%B3%BB%E4%BA%BA%E6%A0%87%E7%AD%BE)
+  - [为用户添加标签](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E4%B8%BA%E7%94%A8%E6%88%B7%E6%B7%BB%E5%8A%A0%E6%A0%87%E7%AD%BE)
+  - [删除用户标签](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%88%A0%E9%99%A4%E7%94%A8%E6%88%B7%E6%A0%87%E7%AD%BE)
+  - [删除标签](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%88%A0%E9%99%A4%E6%A0%87%E7%AD%BE)
+  - [获取用户标签](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E8%8E%B7%E5%8F%96%E7%94%A8%E6%88%B7%E6%A0%87%E7%AD%BE)
 
 ## 登录机器人
 ### 创建机器人
@@ -142,6 +142,19 @@ const sendMessage = async (toUserId: string, payload: any): Promise<Message> => 
 ### 发送文字
 ```typescript
 const message = await sendMessage("filehelper", "Hello World");
+```
+### 发送文字,群聊@某人
+```typescript
+const toRoom = await bot.Room.load("xxx@chatroom");
+
+const atUserIdList = ["wxid_xxx", "wxid_yyy"];
+const atUserList: Contact[] = [];
+for (const userId of atUserIdList) {
+  const contact = await bot.Contact.load(userId);
+  atUserList.push(contact!);
+}
+
+const message = (await toRoom.say(payload, ...atUserList)) as Message;
 ```
 ### 发送联系人名片
 ```typescript
