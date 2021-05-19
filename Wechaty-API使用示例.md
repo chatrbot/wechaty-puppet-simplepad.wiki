@@ -1,7 +1,7 @@
 ## 使用示例
 > 这里是基本的Wechaty使用示例,具体操作和项目结构可以根据自己项目来修改
 - Start
-  - [创建机器人]()
+  - [创建机器人](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%88%9B%E5%BB%BA%E6%9C%BA%E5%99%A8%E4%BA%BA)
   - [启动机器人和注册回调事件]()
 - Message
 - Contact
