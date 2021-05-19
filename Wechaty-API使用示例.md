@@ -420,7 +420,13 @@ const contact = (await bot.Contact.find({ id:"wxid_xxx" }))!;
 const otherAvatarFileBox: FileBox = await contact.avatar();
 ```
 ### 删除联系人
-待开发
+```typescript
+const contact = await bot.Contact.find("SomeOne")
+if(contact){
+  const puppet = bot.puppet as PuppetSimplePad
+  puppet.deleteContact(contact.id)
+}
+```
 ### 通过好友申请
 ```typescript
 bot.on("friendship", async (friendship: Friendship) => {
