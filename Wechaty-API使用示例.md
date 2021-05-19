@@ -63,6 +63,7 @@ const bot = new Wechaty({ puppet })
 ### 启动机器人和注册回调事件
 - 这里获取扫码图片看起来繁琐其实只是[获取图片]->[解析内容]->[根据内容生成二维码]这几步  
 - 二维码获取只有在第一次登录的时候需要,之后如果账户没有退出(手机上退出其他平台)下次启动会自动登录,无需扫码  
+- 首次登录的账户可能会在一天后掉线,重新登录即可
   
 如果觉得麻烦可以  
 - 直接把获得的二维码图片写入本地文件
@@ -430,4 +431,138 @@ await bot.Friendship.add(contact!, "朋友，你好");
 ```typescript
 const contact = await bot.Friendship.search({ weixin: "PadLocal" });
 await bot.Friendship.add(contact!, "朋友，你好");
+```
+## 群聊
+### 获取群聊列表
+```typescript
+const allRooms = await bot.Room.findAll();
+```
+### 创建群聊
+```typescript
+// 至少两个其他好友
+const memberIdList = ["wxid_xxx", "wxid_yyy"];
+
+const contactList = [];
+for (const userId of memberIdList) {
+  const contact = await bot.Contact.find({ id: userId });
+  contactList.push(contact!);
+}
+
+const roomName = "SimplePad";
+const newRoom = await bot.Room.create(contactList, roomName);
+
+await newRoom.ready();
+await newRoom.say("Hello World!");
+```
+### 获取群聊成员
+```typescript
+const memberList = await room.memberAll();
+```
+### 添加群聊成员
+```typescript
+const room = (await bot.Room.find({ id: "xxx@chatroom" }))!;
+const contact = await bot.Contact.find({ id: "wxid_" });
+await room!.add(contact!);
+
+// 稍微等待一下
+await new Promise((resolve) => setTimeout(resolve, 1000));
+
+// newMemberList 就包含新添加的成员了
+const newMemberList = await room.memberAll();
+```
+### 剔除群聊成员
+```typescript
+const room = (await bot.Room.find({ id: "xxx@chatroom" }))!;
+const contact = await bot.Contact.find({ id: "wxid_" });
+await room.del(contact!);
+
+// 稍微等待一下
+await new Promise((resolve) => setTimeout(resolve, 1000));
+
+// newMemberList 就不包含被删除的联系人
+const newMemberList = await room.memberAll();
+```
+### 获取群聊头像
+```typescript
+const avatarFileBox = await room!.avatar();
+```
+### 获取群聊二维码
+二维码需要 bot 保持在线至少24小时后才能获取，否则会出现“生成的群二维码已经失效”的错误
+```typescript
+const qrString = await room.qrCode();
+// 用二维码生成工具，将 qrString 生成为二维码即可
+```
+### 获取/设置群聊名称
+```typescript
+// 获取
+const oldTopic = await room.topic();
+// 设置
+await room.topic("新的群聊名称");
+```
+### 获取/设置群公告
+```typescript
+// 获取
+const announcement = await room.announce();
+// 设置
+await room.announce("新的群公告");
+```
+### 退出群聊
+```typescript
+await room.quit();
+```
+### 通过群邀请（加入他人的群聊）
+```typescript
+bot.on("room-invite", async (roomInvite: RoomInvitation) => {
+  await roomInvite.accept();
+});
+```
+### 有人加入群聊通知
+```typescript
+bot.on("room-join", async (room: Room, inviteeList: Contact[], inviter: Contact, date) => {
+  log.info(
+    `on room join: ${room.toString()}, inviteeList: ${inviteeList.map((i) => i.id)}, inviter: ${
+      inviter.id
+    }, ${date}`
+  );
+});
+```
+### 有人退出群聊通知
+只有自己是群主或管理员的群才能收到退出群聊通知。
+```typescript
+bot.on("room-leave", async (room: Room, leaverList: Contact[], remover?: Contact, date?: Date) => {
+  log.info(
+    `on room leave: ${room.toString()}, leaverList: ${leaverList.map((l) => l.id)}, remover: ${
+      remover?.id
+    } ${date}`
+  );
+});
+```
+### 群聊名称发生变化通知
+```typescript
+bot.on("room-topic", async (room: Room, newTopic: string, oldTopic: string, changer: Contact, date?: Date) => {
+  log.info(`on room topic: ${room.toString()}, ${newTopic}, ${oldTopic}, ${changer.toString()}, ${date}`);
+});
+```
+## 联系人标签
+### 为用户添加标签
+```typescript
+const tag = await bot.Tag.get("标签名称");
+const contact = await bot.Contact.find({ id: "wxid_xxx" });
+await tag.add(contact!);
+```
+### 删除用户标签
+```typescript
+const tag = await bot.Tag.get("标签名称");
+const contact = await bot.Contact.find({ id: "wxid_xxx" });
+await tag.remove(contact!);
+```
+### 删除标签
+```typescript
+const tag = await bot.Tag.get("标签名称");
+await bot.Tag.delete(tag);
+```
+### 获取用户标签
+```typescript
+const contact = await bot.Contact.find({ id: "wxid_xxx" });
+const tags = await contact!.tags();
 ```
