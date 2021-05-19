@@ -5,7 +5,7 @@
   - [启动机器人和注册回调事件](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%90%AF%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%92%8C%E6%B3%A8%E5%86%8C%E5%9B%9E%E8%B0%83%E4%BA%8B%E4%BB%B6)
 - [发送消息](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF)
   - [发送文字](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E6%96%87%E5%AD%97)
-  - [发送文字,群聊@某人](#)
+  - [发送文字,群聊@某人](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#)
   - [发送联系人名片](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E8%81%94%E7%B3%BB%E4%BA%BA%E5%90%8D%E7%89%87)
   - [发送图片](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E5%9B%BE%E7%89%87)
   - [发送语音](https://github.com/chatrbot/wechaty-puppet-simplepad/wiki/Wechaty-API%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B#%E5%8F%91%E9%80%81%E8%AF%AD%E9%9F%B3)
