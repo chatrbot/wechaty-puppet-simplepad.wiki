@@ -11,4 +11,4 @@ $ node -v // >= v12.0.0
 
 ## 获取Demo
 我们为您准备了一个简单的[Demo](https://github.com/chatrbot/wechaty-puppet-simplepad-demo)项目来熟悉Wechaty-Puppet-SimplePad  
-您可以按照Demo中的指印来体验SimplePad
+您可以按照Demo中的指引来体验SimplePad
